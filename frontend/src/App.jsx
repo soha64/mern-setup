@@ -8,7 +8,7 @@ function App() {
   useEffect(() => {
     // Points to backend local port for now
     // Replace this line:
-  axios.get('https://your-backend-url.onrender.com/api/message')
+  axios.get('https://mern-setup-ezns.onrender.com/api/message')
       .then(res => setMessage(res.data.message))
       .catch(err => setMessage('Error connecting to backend'));
   }, []);
