@@ -7,7 +7,8 @@ function App() {
 
   useEffect(() => {
     // Points to backend local port for now
-    axios.get('http://localhost:5000/api/message')
+    // Replace this line:
+  axios.get('https://your-backend-url.onrender.com/api/message')
       .then(res => setMessage(res.data.message))
       .catch(err => setMessage('Error connecting to backend'));
   }, []);
